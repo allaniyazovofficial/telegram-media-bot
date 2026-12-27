@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: uz-media-music-bot
+    runtime: python
+    plan: free
+    buildCommand: apt-get update && apt-get install -y ffmpeg && pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+￼Enter
